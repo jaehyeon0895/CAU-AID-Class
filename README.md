@@ -70,4 +70,4 @@ Predicted Label:  Setosa
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
 
 ## Author
-Developed by [Your Name](https://github.com/yourusername)
+Developed by [문재현](https://github.com/jaehyeon0895)
