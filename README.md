@@ -25,7 +25,7 @@ All packages and versions are listed in `requirements.txt`.
 ## Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/CAU-AID-Class.git
+   git clone https://github.com/jaehyeon0895/CAU-AID-Class.git
    ```
 2. Navigate to the project directory:
    ```bash
